@@ -4,102 +4,253 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Goutham Vijayakumar | Data Science</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">GV</a>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#interests">Interests</a>
+      </div>
+    </div>
+  </nav>
+
   <main class="container">
-    <header>
-      <h1>Goutham Vijayakumar</h1>
-      <p class="subtitle">
+
+    <header class="hero" id="hero">
+      <div class="hero-badge animate-in">Data Science &amp; ML</div>
+      <h1 class="hero-title animate-in">
+        Hi, I'm <span class="gradient-text">Goutham Vijayakumar</span>
+      </h1>
+      <p class="hero-subtitle animate-in">
         Integrated M.Sc. Data Science · Amrita Vishwa Vidyapeetham
       </p>
+      <div class="hero-cta animate-in">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#skills" class="btn btn-outline">My Skills</a>
+      </div>
     </header>
 
-    <section>
-      <h2>Profile</h2>
-      <p>
-        Data Science student with strong experience in machine learning,
-        reinforcement learning, and physics-informed neural networks.
-        Focused on building models from first principles and working
-        across the full machine learning pipeline.
-      </p>
+    <section id="profile" class="section">
+      <h2 class="section-title animate-in">
+        <span class="section-icon">&#9672;</span> Profile
+      </h2>
+      <div class="profile-card animate-in">
+        <p>
+          Data Science student with strong experience in <strong>machine learning</strong>,
+          <strong>reinforcement learning</strong>, and <strong>physics-informed neural networks</strong>.
+          Focused on building models from first principles and working
+          across the full machine learning pipeline.
+        </p>
+        <div class="profile-stats">
+          <div class="stat">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Major Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Tools &amp; Languages</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">ML Domains</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Technical Skills</h2>
+    <section id="skills" class="section">
+      <h2 class="section-title animate-in">
+        <span class="section-icon">&#9670;</span> Technical Skills
+      </h2>
 
-      <h3>Programming & Tools</h3>
-      <ul>
-        <li>Python (Advanced), MATLAB (Intermediate)</li>
-        <li>SQL (PostgreSQL), MongoDB</li>
-        <li>Flask, FastAPI, Django</li>
-        <li>Git, LaTeX (Elsevier / CAS / Beamer)</li>
-        <li>UiPath, Cisco Packet Tracer</li>
-      </ul>
-
-      <h3>Machine Learning & AI</h3>
-      <ul>
-        <li>Supervised & Unsupervised Learning</li>
-        <li>Deep Learning, PINNs</li>
-        <li>Reinforcement Learning, Multi-Agent Systems</li>
-        <li>Time-Series Modeling (RNN, LSTM)</li>
-        <li>Model Evaluation (ROC-AUC, MAE, RMSE, R²)</li>
-      </ul>
+      <div class="skills-grid">
+        <div class="skill-category animate-in">
+          <h3>Programming &amp; Tools</h3>
+          <div class="tags">
+            <span class="tag tag-lang">Python</span>
+            <span class="tag tag-lang">MATLAB</span>
+            <span class="tag tag-data">SQL / PostgreSQL</span>
+            <span class="tag tag-data">MongoDB</span>
+            <span class="tag tag-web">Flask</span>
+            <span class="tag tag-web">FastAPI</span>
+            <span class="tag tag-web">Django</span>
+            <span class="tag tag-tool">Git</span>
+            <span class="tag tag-tool">LaTeX</span>
+            <span class="tag tag-tool">UiPath</span>
+            <span class="tag tag-tool">Cisco Packet Tracer</span>
+          </div>
+        </div>
+        <div class="skill-category animate-in">
+          <h3>Machine Learning &amp; AI</h3>
+          <div class="tags">
+            <span class="tag tag-ml">Supervised Learning</span>
+            <span class="tag tag-ml">Unsupervised Learning</span>
+            <span class="tag tag-ml">Deep Learning</span>
+            <span class="tag tag-ml">PINNs</span>
+            <span class="tag tag-ml">Reinforcement Learning</span>
+            <span class="tag tag-ml">Multi-Agent Systems</span>
+            <span class="tag tag-ml">Time-Series Modeling</span>
+            <span class="tag tag-ml">RNN / LSTM</span>
+            <span class="tag tag-eval">ROC-AUC</span>
+            <span class="tag tag-eval">MAE / RMSE</span>
+            <span class="tag tag-eval">R²</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Major Projects</h2>
+    <section id="projects" class="section">
+      <h2 class="section-title animate-in">
+        <span class="section-icon">&#9654;</span> Major Projects
+      </h2>
 
-      <article>
-        <h3>Physics-Informed Neural Networks for HVAC Systems</h3>
-        <ul>
-          <li>Embedded governing physical equations into loss functions</li>
-          <li>Validated models using MAE, RMSE, and R²</li>
-          <li>Compared data-driven and physics-informed approaches</li>
-        </ul>
-      </article>
+      <div class="projects-grid">
+        <article class="project-card animate-in" tabindex="0">
+          <div class="project-number">01</div>
+          <h3>Physics-Informed Neural Networks for HVAC Systems</h3>
+          <p>Embedded governing physical equations into neural network loss functions to model HVAC thermal dynamics.</p>
+          <ul>
+            <li>Validated models using MAE, RMSE, and R²</li>
+            <li>Compared data-driven and physics-informed approaches</li>
+          </ul>
+          <div class="project-tags">
+            <span>PINNs</span><span>Deep Learning</span><span>HVAC</span>
+          </div>
+        </article>
 
-      <article>
-        <h3>Reinforcement Learning for Smart Irrigation</h3>
-        <ul>
-          <li>Formulated irrigation as a sequential decision problem</li>
-          <li>Optimized water usage while maintaining crop health</li>
-          <li>Outperformed fixed rule-based irrigation strategies</li>
-        </ul>
-      </article>
+        <article class="project-card animate-in" tabindex="0">
+          <div class="project-number">02</div>
+          <h3>Reinforcement Learning for Smart Irrigation</h3>
+          <p>Formulated irrigation as a sequential decision problem using RL agents to optimize water usage.</p>
+          <ul>
+            <li>Optimized water usage while maintaining crop health</li>
+            <li>Outperformed fixed rule-based irrigation strategies</li>
+          </ul>
+          <div class="project-tags">
+            <span>RL</span><span>Agriculture</span><span>Optimization</span>
+          </div>
+        </article>
 
-      <article>
-        <h3>Machine Learning for Network Security (ASNM)</h3>
-        <ul>
-          <li>Processed and combined multiple ASNM datasets</li>
-          <li>Performed robustness-focused evaluation of classifiers</li>
-        </ul>
-      </article>
+        <article class="project-card animate-in" tabindex="0">
+          <div class="project-number">03</div>
+          <h3>Machine Learning for Network Security (ASNM)</h3>
+          <p>Processed and combined multiple ASNM datasets for robustness-focused classifier evaluation.</p>
+          <ul>
+            <li>Performed robustness-focused evaluation of classifiers</li>
+          </ul>
+          <div class="project-tags">
+            <span>Security</span><span>Classification</span><span>ASNM</span>
+          </div>
+        </article>
 
-      <article>
-        <h3>Boosting Model Benchmarking</h3>
-        <ul>
-          <li>Compared 23 boosting-based models</li>
-          <li>Analyzed pre- and post-tuning performance</li>
-        </ul>
-      </article>
+        <article class="project-card animate-in" tabindex="0">
+          <div class="project-number">04</div>
+          <h3>Boosting Model Benchmarking</h3>
+          <p>Comprehensive comparison of 23 boosting-based models with pre- and post-tuning analysis.</p>
+          <ul>
+            <li>Analyzed pre- and post-tuning performance across datasets</li>
+          </ul>
+          <div class="project-tags">
+            <span>Boosting</span><span>Benchmarking</span><span>Ensemble</span>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section>
-      <h2>Career Interests</h2>
-      <ul>
-        <li>Machine Learning Research</li>
-        <li>Scientific Machine Learning</li>
-        <li>Reinforcement Learning</li>
-        <li>AI for Energy and Sustainability</li>
-      </ul>
+    <section id="interests" class="section">
+      <h2 class="section-title animate-in">
+        <span class="section-icon">&#10026;</span> Career Interests
+      </h2>
+      <div class="interests-grid animate-in">
+        <div class="interest-item">
+          <div class="interest-icon">&#128300;</div>
+          <span>Machine Learning Research</span>
+        </div>
+        <div class="interest-item">
+          <div class="interest-icon">&#9881;</div>
+          <span>Scientific Machine Learning</span>
+        </div>
+        <div class="interest-item">
+          <div class="interest-icon">&#127919;</div>
+          <span>Reinforcement Learning</span>
+        </div>
+        <div class="interest-item">
+          <div class="interest-icon">&#127793;</div>
+          <span>AI for Energy &amp; Sustainability</span>
+        </div>
+      </div>
     </section>
 
     <footer>
-      <p>© 2026 Goutham Vijayakumar</p>
+      <p>&copy; 2026 Goutham Vijayakumar</p>
     </footer>
+
   </main>
+
+  <script>
+    // Scroll-triggered animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.animate-in').forEach(el => observer.observe(el));
+
+    // Navbar scroll effect
+    let lastScroll = 0;
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.scrollY;
+      if (currentScroll > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      lastScroll = currentScroll;
+    });
+
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Active nav link highlighting on scroll
+    const sections = document.querySelectorAll('.section');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
 
 </body>
 </html>
